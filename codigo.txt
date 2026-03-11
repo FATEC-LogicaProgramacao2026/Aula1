@@ -1,0 +1,25 @@
+algoritmo "Meu Primeiro Programa"
+
+var
+   nome: caractere
+   idade: inteiro
+   valor: inteiro
+   condicao: logico
+
+inicio
+   escreval("Digite seu nome: ")
+   leia(nome)
+   escreval("Digite sua idade: ")
+   leia(idade)
+   escreval("Digite valor do serviço: " )
+   leia(valor)
+
+   condicao <- idade < 18 ou idade > 75 ou valor > 7500
+   escreval("Essa condição deu: ", condicao)
+
+   se(condicao) entao
+       escreval("Infelizmente voce nao foi selecionado")
+   senao
+       escreval("Voce ", nome," foi selecionado")
+   fimse
+fimalgoritmo
