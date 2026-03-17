@@ -1,4 +1,4 @@
-algoritmo "Meu Primeiro Programa"
+algoritmo "Condicional"
 
 var
    nome: caractere
